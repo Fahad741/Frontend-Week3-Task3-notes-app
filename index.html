@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header>
+        <h1>📝 My notes</h1>
+        <p>Create, edit and manage your notes.</p>
+    </header>
+    <main>
+        <section class="note-form">
+            <h2>Create a Note</h2>
+
+            <input type="text" id="noteTitle" placeholder="Enter note title">
+            <p id="titleError" class="error"></p>
+            <textarea  id="noteContent" placeholder="Write your note here..." ></textarea>
+            <p id="contentError" class="error"></p>
+            <button id="addNoteBtn">Add Note</button>
+        </section>
+
+        <section class="search-section">
+            <h2>My Notes</h2>
+            <input type="text" id="searchInput" placeholder="Search your notes...">
+        </section>
+
+        <section class="notes-section">
+            <div id = "notesContainer">
+
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Notes App. All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
